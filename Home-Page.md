@@ -4,89 +4,54 @@
 
 We have decided that terraria doesn’t have enough fun explosives, so we came up with a solution! We introduce to you Extra Explosives! Extra Explosives takes old boring bombs and makes them useful again(Even in late game). We are continuously updating and working on this mod, more explosives to come with some unique properties and explosions. Check us out on discord to voice your opinion and thoughts on bugs, balancing, and what other explosives you might like to see.
 
-
-Multiplayer compatible!
-
-Extra Explosives is also available in the mod browser! 
-
-
 Torch Bomb
 
 Creates a spread of torches on a wall
-
-TorchBomb.gif
-
 
 
 Phase Bomb
 
 Hold left mouse button to phase the bomb through the ground, once you release the bomb detonates
 
-PhaseBomb.gif
-
-
 
 Leveler
 
 Clears out a flat plain for you to build or do whatever with
-
-Leveler.gif
-
 
 
 Lavamite
 
 Creates an area of lava
 
-Lavamite.gif
-
-
 
 Hydromite
 
 Creates an area of water
-
-Hydromite.gif
-
 
 
 House Bomb
 
 Creates a small NPC house
 
-HouseBomb.gif
-
-
 
 Dynaglowmite
 
 Shoots out sticky glowsticks in all directions to light up a large or enclosed area
-
-DynaGlowmite.gif
-
 
 
 Deliquidifier 
 
 Removes liquid
 
-Deliquidafier.gif
-
-
 
 Critter Bomb
 
 Spawns in a variety of gold critters
 
-CritterBomb.gif
-
-
 
 Big Bouncy Dynamite
 
 One big bouncy dynamite that blows up into tons of mini bouncy dynamite
-
-BigBouncyDynamite.gif
 
 
 
@@ -94,97 +59,50 @@ Breaken the banken
 
 Spawns in money were thrown (Obtainable only through boss drops)
 
-[ATTACH=full]267691[/ATTACH]
-
-
 
 Cluster Bomb
 
 One bomb that splits up into more bombs, that splits into more bombs. Crazy
-
-ClusterBomb.gif
-
 
 
 Reforge Bomb
 
 Reforge up to 3 items at a time, press P to open up the UI.
 
-ReforgeBomb.gif
+Multiplayer compatible!
 
-Check out the rest in-game!
-
-
-
-[SPOILER="Config Settings"]
+Extra Explosives is also available in the mod browser! 
 
 
-
-[/SPOILER]
-
-
-
-[SPOILER="Combine"]
-
-Combining!
+## Combining!
 
 You can now combine (as of right now the bullet boom) explosives with elements/ammo
 
 Supporting Calamity and Thorium bullets
 
-
-
-[/SPOILER]
-
-
-
-[SPOILER="Reforge Bomb UI"]
-
+## Reforge UI
 Press "P" To open or set the hotkey in the settings!
 
 
-
-[/SPOILER]
-
-
-
+## Discord
 Check us out on discord for more!
 
 Our discord will have more info on what's currently being worked on and other exclusive content
-
-
-
 Discord: Join the Extra Explosives Discord Server!
-
-
-
-GITHUB: VolcanicMG/ExtraExplosives
-
-Direct Download: http://javid.ddns.net/tModLoader/download.php?Down=mods/ExtraExplosives.tmod
-
 
 
 DISCLAIMER: WE ARE NOT RESPONSIBLE FOR ANY AND ALL DAMAGES INFLICTED ON YOUR PRECIOUS WORLD!!!
 
 
 
-[SPOILER="Developers"]
+[VolcanicMG](https://forums.terraria.org/index.php?members/volcanicmg.180007/)
 
-[URL unfurl="true"]https://forums.terraria.org/index.php?members/codeloquence.180007/[/URL]
-
-[URL unfurl="true"]https://forums.terraria.org/index.php?members/volcanicmg.158756/[/URL]
-
-[/SPOILER]
-
+[Codeloquence](https://forums.terraria.org/index.php?members/codeloquence.180007/)
 
 
 Special thanks to those who helped us with coding issues here and there!
 
-
-
-[SPOILER="Changelog"]
-
-CHANGELOG:
+## CHANGELOG:
 
 V1.5
 
@@ -247,10 +165,3 @@ Added an icon
 V1.0
 
 Initial release
-
-
-
-
-
-[/SPOILER]
-
