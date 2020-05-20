@@ -1,4 +1,4 @@
-# Crafting
+
 ### Pre-Hardmode Items:
 
 **Basic Explosive** _(Crafting: Grenade(1), gel(5), stoneblock(2) or copperbar(5), gel(7), stoneblock(2), torch(1),  What is needed to craft: Workbench)_
