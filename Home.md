@@ -8,6 +8,9 @@ _**Multiplayer compatible!**_
 
 Extra Explosives is also available in the mod browser! 
 
+
+DISCLAIMER: WE ARE NOT RESPONSIBLE FOR ANY AND ALL DAMAGES INFLICTED ON YOUR PRECIOUS WORLD, ALONG WITH ANY UNEXPECTED COMPUTER CRASHES THAT YOU MIGHT HAVE BECAUSE OF THE MOD. THIS INCLUDES ALL COMPUTER ISSUES PERTAINING TO THE MOD. (Some explosives might be too much for your PC to handle.)
+
 ## Combining!
 
 You can now combine (as of right now the bullet boom) explosives with elements/ammo
@@ -23,11 +26,6 @@ Check us out on discord for more!
 
 Our discord will have more info on what's currently being worked on and other exclusive content
 Discord: Join the Extra Explosives Discord Server!
-
-
-DISCLAIMER: WE ARE NOT RESPONSIBLE FOR ANY AND ALL DAMAGES INFLICTED ON YOUR PRECIOUS WORLD, ALONG WITH ANY UNEXPECTED COMPUTER CRASHES THAT YOU MIGHT HAVE BECAUSE OF THE MOD. THIS INCLUDES ALL COMPUTER ISSUES PERTAINING TO THE MOD. (Some explosives might be too much for your PC to handle.)
-
-
 
 [VolcanicMG](https://forums.terraria.org/index.php?members/volcanicmg.180007/)
 
