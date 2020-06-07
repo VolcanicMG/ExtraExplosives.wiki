@@ -1,77 +1,137 @@
 # V2.0
 **06/07/2020**
+
 Fixed Mod Integration
+
 Fixed the C4 craft item to Myth anvil
+
 Fixed the Flashbang sound
+
 Fixed dust config bugs
+
 Fixed multiplayer sync issues
+
 Fixed issues with the offset for most bombs
+
 Fixed some dust issues
+
 Fixed chests breaking in MP
+
 Fixed bombs not being able to break blocks along the edge of the world
+
 Updated some bombs to be more user friendly
+
 Updated Discord Server
+
 Updated the reforge UI
+
 Updated most sprites
+
 Updated some of the tooltips for the explosives
+
 Updated Forums Page
+
 New Discord Rules
+
 Optimized all current projectiles
+
 Made large explosives lag friendly
+
 Added the nuke
+
 Added the rocket minigun
+
 Added the flashbang
+
 Added Hellavator
+
 Added Troll bomb
+
 Added the Air Strike
+
 Added the bomb buddy
+
 Added the Atom bomb
+
 Added the BOOMerang
+
 Added the meteorite buster
+
 Added more config options for block/wall breaking
+
 Added 2 new block types
+
 Added a new debuff
+
 Added new dust types
+
 Plane?
+
 New Boss Info?
+
 Implemented Wiki - WIP
+
 Implemented XML scripts
+
 Change bullet boom item to Empty shell for "Combining"
+
 Created a projectile template
+
 And many more fixes
+
 
 # V1.5
 **04/30/2020**
+
 Fixed the heavy bomb
+
 Worked out a bug for the C4
+
 Added the reforge bomb
+
 
 # V1.4.3
 **04/25/2020**
+
 Added Calamity and Thorium bullet compatibility for the bullet boom
+
 
 # V1.4.1
 **04/24/2020**
+
 Added Calamity & Thorium Compatability
-Fixed a few bug
+
+Fixed a few bugs
+
 
 # V1.4
 **04/23/2020**
+
 Added recipes for vanilla bombs
+
 Introduced bomb/ammo combining with Captain Explosive.
+
 
 # V1.3.2
 **04/21/2020**
+
 Updated the defaults for the config
+
 
 # V1.3
 **04/20/2020**
+
 Added Dust/Particle control - New config option to change Dust/Particle amount
+
 
 # V1.2
 **04/20/2020**
+
 Uploaded image icon
+
 
 # V1
 **04/19/2020**
+
 Initial Release
+
