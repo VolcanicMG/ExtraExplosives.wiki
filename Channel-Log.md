@@ -121,7 +121,9 @@ Updated the defaults for the config
 # V1.3
 **04/20/2020**
 
-Added Dust/Particle control - New config option to change Dust/Particle amount
+Added Dust/Particle control
+
+New config option to change Dust/Particle amount
 
 
 # V1.2
@@ -130,7 +132,7 @@ Added Dust/Particle control - New config option to change Dust/Particle amount
 Uploaded image icon
 
 
-# V1
+# V1.0
 **04/19/2020**
 
 Initial Release
