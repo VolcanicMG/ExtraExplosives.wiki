@@ -1,6 +1,6 @@
 
 # EXTRA EXPLOSIVES
-### Latest Stable Release - V2.0 _06/07/2020_
+### Latest Stable Release - V2.0 - _06/07/2020_
 
 
 **Welcome to the astonishing world of explosives!**
@@ -9,11 +9,19 @@ We have decided that Terraria doesn’t have enough fun explosives, so we came u
 
 _**Multiplayer Compatible and available in the Mod Browser!**_
 
-DISCLAIMER: WE ARE NOT RESPONSIBLE FOR ANY AND ALL DAMAGES INFLICTED ON YOUR PRECIOUS WORLD, ALONG WITH ANY UNEXPECTED COMPUTER CRASHES THAT YOU MIGHT HAVE BECAUSE OF THE MOD. THIS INCLUDES ALL COMPUTER ISSUES PERTAINING TO THE MOD.      _(Some explosives might be too much for your PC to handle)_
+DISCLAIMER: WE ARE NOT RESPONSIBLE FOR ANY AND ALL DAMAGES INFLICTED ON YOUR PRECIOUS WORLD, ALONG WITH ANY UNEXPECTED COMPUTER CRASHES THAT YOU MAY OR MAY NOT HAVE BECAUSE OF THE MOD. THIS INCLUDES ALL COMPUTER ISSUES PERTAINING TO THE MOD. _(Some explosives might be too much for your PC to handle)_
 
 
 ## Mod Config
-Press "P" To open or set the hotkey in the settings!
+Allows for the toggling of certain bombs to break walls.
+
+Allows for the toggling of certain bombs to break blocks.
+
+Allows for the setting of overall dust amounts. _(Set this low for slower PCs)_
+
+Allows a keybind to be set for detonating certain bombs.
+
+Allows a keybind to be set for opening the Reforge Bomb UI.
 
 
 ## Discord
