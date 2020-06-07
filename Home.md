@@ -1,7 +1,8 @@
 
 # EXTRA EXPLOSIVES
-**V1.5**
+**Latest Stable Release - V1.5**
 
+**Welcome to the astonishing world of explosives!**
 We have decided that terraria doesn’t have enough fun explosives, so we came up with a solution! We introduce to you Extra Explosives! Extra Explosives takes old boring bombs and makes them useful again(Even in late game). We are continuously updating and working on this mod, more explosives to come with some unique properties and explosions. Check us out on discord to voice your opinion and thoughts on bugs, balancing, and what other explosives you might like to see.
 
 _**Multiplayer compatible!**_
