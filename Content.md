@@ -1,4 +1,32 @@
-# Under Construction
+# Explosives
+
+# Weapons
+
+**Air Strike** - Send them down!
+
+**BOOmerang** - It's Coming Back!!
+
+**Rocket Minigun** - Uses up a lot of rockets...
+
+# Items
+
+**Sponge** - Not very absorbent on its own...
+
+# Pets
+
+**Bomb Buddy** - A likely companion?
+
+# NPCs
+
+**Captain Explosive** - He doesn't need a hook... He's got all the fire-power he needs.
+
+# Tiles
+
+**Nuclear Waste Surface** - Known for its intriguing particle effects, this green goo is satisfying to look at but not worth touching!
+
+**Nuclear Waste Sub-Surface** - Similar to its Surface counterpart, this green goo has no particles but stings none-the-less!
+
+# In Development
 Torch Bomb
 
 Creates a spread of torches on a wall
