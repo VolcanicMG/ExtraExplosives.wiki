@@ -47,7 +47,17 @@
 
 **NPC Spawner** _(Crafting: One of each basic, small, medium, large, mega, gigantic, bigbouncy, dynaglowmite, grenade(20), (tissue(10) or shadowscale(10)), What is needed to craft: Anvil)_
 
-**Reforge Bomb** _(Crafting: Heavy Bomb, gold or platinum hammer, What is needed to craft: Anvil_
+**Reforge Bomb** _(Crafting: Heavy Bomb(1), gold or platinum hammer(1), What is needed to craft: Anvil)_
+
+**Meteorite Buster** _(Crafting: Dynamite(3), Meteorite(1), What is needed to craft: Anvil)_
+
+**BOOMerang** _(Crafting: Flamerang(1), Dynamite(2), What is needed to craft: Anvil)_
+
+**Troll Bomb** _(Crafting: BouncyDynamite(1), Torch(1), Ale(1), What is needed to craft: Workbench)_
+
+**Flash Bang** _(Crafting: Explosive Powder(1), Grenade(1), What is needed to craft: Anvil)_
+
+**Hellavator** _(Crafting: HeavyBomb(5), Deliquidifier(5), IronPickaxe(2), What is needed to craft: Anvil)_
 
 
 
@@ -57,4 +67,14 @@
 
 **Bullet Boom** _(Crafting: ExplodingBullet(20), Gel(10), small(1) , What is needed to craft: Anvil)_
 
-**Arena Builder** _(Crafting: Gigantic(1), leveler, housebomb(1), deliquidifier(1), torchbomb(1), wood(100), crystal block(100),  What is needed to craft: Myth Anvil)_
+**Arena Builder** _(Crafting: Gigantic(1), leveler, housebomb(1), Deliquidifier(1), torchbomb(1), wood(100), crystal block(100),  What is needed to craft: Myth Anvil)_
+
+**First Strike Controller (Nuke)** _(Crafting: Gigantic(10), MartianConduitPlating(25), Wire(50), ShroomiteBar(25), What is needed to craft: Mythril Anvil)_
+
+**Atom Bomb** _(Crafting: FragmentNebula(1), FragmentSolar(1), FragmentStardust(1), FragmentVortex(1), Lunarbar(1), What is needed to craft: LunarCraftingStation)_
+
+**Bomb Buddy** _(Can Not Be Crafted)_
+
+**Air Strike** _(Crafting: RocketLauncher(1), DaedalusStormbow(1), What is needed to craft: Mythril Anvil)_
+
+**Rocket Minigun** _(Crafting: RocketLauncher(1), Chaingun(1), What is needed to craft: Mythril Anvil)_
