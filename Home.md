@@ -25,7 +25,7 @@ Press "P" To open or set the hotkey in the settings!
 Check us out on discord for more!
 
 Our discord will have more info on what's currently being worked on and other exclusive content
-Discord: Join the Extra Explosives Discord Server!
+Discord: [Join The Extra Explosives Discord!](https://discord.com/invite/gTQjQz4)
 
 [VolcanicMG](https://forums.terraria.org/index.php?members/volcanicmg.180007/)
 
