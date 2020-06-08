@@ -1,6 +1,6 @@
 
 # EXTRA EXPLOSIVES
-### [Latest Stable Release - V2.0 - _06/07/2020_](https://github.com/VolcanicMG/ExtraExplosives/releases)
+### [Latest Stable Release: V2.0 - _06/07/2020_](https://github.com/VolcanicMG/ExtraExplosives/releases)
 
 **Welcome to the astonishing world of explosives!**
 
