@@ -1,4 +1,4 @@
-#Extra Explosives Crafting Recipes
+# Extra Explosives Crafting Recipes
 
 ## Pre-Hardmode Items:
 
