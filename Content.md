@@ -1,7 +1,7 @@
 # Explosives
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/ArenaBuilderItem.png)
-**Arena Builder** - Explodes into existents a 240 X 120 arena equipped with only the finest of platforms and lights.
+ **Arena Builder** - Explodes into existents a 240 X 120 arena equipped with only the finest of platforms and lights.
 
 **Atom Bomb** - What power... Breaks one block... _Can Destroy anything... Besides the immortal chest..._
 
