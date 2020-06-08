@@ -35,5 +35,7 @@ Developer: [VolcanicMG](https://forums.terraria.org/index.php?members/volcanicmg
 
 Developer: [Codeloquence](https://forums.terraria.org/index.php?members/codeloquence.180007/)
 
+Spriter: [Kranot](https://forums.terraria.org/index.php?members/kranot.117979/)
+
 
 _**Special thanks to those who helped us with coding issues here and there!**_
