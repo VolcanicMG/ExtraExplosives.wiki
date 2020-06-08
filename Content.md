@@ -1,10 +1,12 @@
 # Explosives
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/ArenaBuilderItem.png)
- **Arena Builder** - Explodes into existents a 240 X 120 arena equipped with only the finest of platforms and lights.
+**Arena Builder** - Explodes into existents a 240 X 120 arena equipped with only the finest of platforms and lights.
 
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/AtomBombItem.png)
 **Atom Bomb** - What power... Breaks one block... _Can Destroy anything... Besides the immortal chest..._
 
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/BasicExplosiveItem.png)
 **Basic Explosive** - The most basic explosive.
 
 **Big Bouncy Dynamite** - Lots of fun and it's all packed in one.
