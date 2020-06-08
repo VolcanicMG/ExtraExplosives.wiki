@@ -72,13 +72,12 @@
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/MeteoriteBusterItem.png)
 **Meteorite Buster** - Only targets meteorites.
 
-![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/PhaseBombItem.png)
 **Phase Bomb** - It just goes right through the ground!! Hold left click to phase, upon release, the bomb will blow up. _WARNING: Make sure you're not throwing it while your inventory is open(If you have one left)._
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/ReforgeBombItem.png)
 **Reforge Bomb** - Reforge up to 3 items! Change/Set the hotkey in the mod settings.
 
-https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/SmallExplosiveItem.png
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/SmallExplosiveItem.png)
 **Small Explosive** - Eh, about the size of a bomb.
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/TheLevelerItem.png)
@@ -123,10 +122,8 @@ https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/Small
 
 # Tiles
 
-![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Tiles/NuclearWasteSurfaceTile.png)
 **Nuclear Waste Surface** - Known for its intriguing particle effects, this green goo is satisfying to look at but not worth touching!
 
-![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Tiles/NuclearWasteSubSurfaceTile.png)
 **Nuclear Waste Sub-Surface** - Similar to its Surface counterpart, this green goo has no particles but stings none-the-less!
 
 
