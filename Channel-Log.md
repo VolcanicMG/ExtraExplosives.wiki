@@ -1,3 +1,21 @@
+# V2.1
+**06/08/2020**
+
+Removed Captain Explosives Spawner Item
+
+Completed The Extra Explosives GitHub Wiki
+
+Updated Recipe List On GitHub Wiki
+
+Fixed Hellavator bug
+
+Fixed grammatical errors in tooltips
+
+Changed Hydromite Recipe
+
+Nerfed Captain Explosive's death
+
+
 # V2.0
 **06/07/2020**
 
