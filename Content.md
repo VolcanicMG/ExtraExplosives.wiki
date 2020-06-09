@@ -111,7 +111,7 @@
 # Pets
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Pets/BombBuddyItem.png)
-**Bomb Buddy** - A likely companion?
+**Cherry Bomb** - A likely companion?
 
 
 # NPCs
