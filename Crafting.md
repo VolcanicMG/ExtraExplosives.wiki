@@ -67,11 +67,11 @@
 
 **Atom Bomb** _(Crafting: FragmentNebula(1), FragmentSolar(1), FragmentStardust(1), FragmentVortex(1), LunarBar(1), What is needed to craft: LunarCraftingStation)_
 
-**Bomb Buddy** _(Can Not Be Crafted)_
-
 **Bullet Boom** _(Crafting: ExplodingBullet(20), Gel(10), Small(1), What is needed to craft: Anvil)_
 
 **C4** _(Crafting: Large(1), Landmine(1), ExplosivePowder(1), Gel(10), ClayBlock(10) , What is needed to craft: Mythril Anvil)_
+
+**Cherry Bomb** _(Can Not Be Crafted)_
 
 **First Strike Controller (Nuke)** _(Crafting: Gigantic(10), MartianConduitPlating(25), Wire(50), ShroomiteBar(25), What is needed to craft: Mythril Anvil)_
 
