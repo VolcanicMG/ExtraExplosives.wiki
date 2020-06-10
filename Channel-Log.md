@@ -1,3 +1,18 @@
+# V2.1.1
+**06/09/2020**
+Changed the BOOMerang to be more user friendly
+
+Changed the small bomb buy amount to 18 silver
+
+Changed a few things with Captain Explosive to make him more balanced
+
+Change the NPC projectile so that it won't harm Captain Explosive or the player
+
+Added the Rainboom
+
+Added more net coding for the nuke to minimize errors in MP
+
+
 # V2.1
 **06/08/2020**
 
