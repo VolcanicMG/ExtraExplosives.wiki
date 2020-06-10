@@ -108,7 +108,7 @@
 
 # Items
 
-![](https://github.com/VolcanicMG/ExtraExplosives/tree/Wiki-Resources/Items)
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Items/SpongeItem.png)
 **Sponge** - Not very absorbent on its own...
 
 
@@ -130,13 +130,13 @@
 **Cherry Bomb** - Aquire this buff by equipping the Cherry Bomb pet.
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Buffs/ExtraExplosivesDaBombBuff.png)
-*DaBomb* - Aquire this buff by using the DaBomb explosive.
+**DaBomb** - Aquire this buff by using the DaBomb explosive.
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Buffs/ExtraExplosivesStunnedBuff.png)
-*Stunned* - This buff freezes you in place and prevent you from using your inventory for a short time.
+**Stunned** - This buff freezes you in place and prevent you from using your inventory for a short time.
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Buffs/RadiatedDebuff.png)
-*Radiated* - This Buff radiates you causing minor damage that adds up over time.
+**Radiated** - This Buff radiates you causing minor damage that adds up over time.
 
 
 # Dusts
