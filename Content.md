@@ -74,6 +74,9 @@
 
 **Phase Bomb** - It just goes right through the ground!! Hold left click to phase, upon release, the bomb will blow up. _WARNING: Make sure you're not throwing it while your inventory is open(If you have one left)._
 
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Projectiles/RainboomProjectile.png)
+**Rainboom** - Such a pretty promise.
+
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/master/Items/Explosives/ReforgeBombItem.png)
 **Reforge Bomb** - Reforge up to 3 items! Change/Set the hotkey in the mod settings.
 
@@ -128,8 +131,6 @@
 
 
 # In Development
-
-**Rainboom** - Such a pretty promise.
 
 **Sun Bomb** - Where'd the sun go? I wouldn't touch it...
 
