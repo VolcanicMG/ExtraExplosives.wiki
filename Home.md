@@ -37,5 +37,6 @@ Developer: [Codeloquence](https://forums.terraria.org/index.php?members/codeloqu
 
 Spriter: [Kranot](https://forums.terraria.org/index.php?members/kranot.117979/)
 
+Contributor: [Charlie](https://forums.terraria.org/index.php?members/charliemccorrmick.198674/)
 
 _**Special thanks to those who helped us with coding issues here and there!**_
