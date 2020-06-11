@@ -46,7 +46,7 @@
 
 **Phase Bomb** _(Crafting: Large(1), MeteoriteBar(2), What is needed to craft: Anvil)_
 
-**Rainboom** _(Crafting: Small(1), WaterBottle(1), Cloud(1), What is needed to craft: Workbench)_
+**Rainboom** _(Crafting: Small(1), WaterBottle(5), Cloud(5), What is needed to craft: Workbench)_
 
 **Reforge Bomb** _(Crafting: HeavyBomb(1), (GoldHammer(1) or PlatinumHammer(1)), What is needed to craft: Anvil)_
 
