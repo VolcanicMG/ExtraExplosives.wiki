@@ -75,7 +75,7 @@
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/PhaseBombSingle.png)
 **Phase Bomb** - It just goes right through the ground!! Hold left click to phase, upon release, the bomb will blow up. _WARNING: Make sure you're not throwing it while your inventory is open(If you have one left)._
 
-![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/RainboomProjectile.png)
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/RainboomItem.png)
 **Rainboom** - Such a pretty promise.
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/ReforgeBombItem.png)
@@ -89,6 +89,9 @@
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/TorchBombItem.png)
 **Torch Bomb** - Spawns in a bunch of torches, light it up! Make sure you have walls to attach too!
+
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/TornadoBombSingle.png)
+**Tornado Bomb** - Here comes the twister! Grab onto something, it's going to be a wild ride.
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/TrollBombItem.png)
 **Troll Bomb** - For your best friend!
