@@ -78,3 +78,5 @@
 **First Strike Controller (Nuke)** _(Crafting: Gigantic(10), MartianConduitPlating(25), Wire(50), ShroomiteBar(25), What is needed to craft: Mythril Anvil)_
 
 **Rocket Minigun** _(Crafting: RocketLauncher(1), Chaingun(1), What is needed to craft: Mythril Anvil)_
+
+**Tornado Bomb** _(Crafting: Bomb(1), Any Iron Bar(5), Soul Of Flight(10), What is needed to craft: Mythril Anvil)_
