@@ -1,5 +1,22 @@
+# V2.2
+**06/13/2020**
+
+C4 can break dungeon tiles
+
+Updated all the explosive code so that the bombs will have a set pickaxe amount
+
+Updated the names captain explosive can have.
+
+Fixed grammar here and there
+
+Added the tornado bomb
+
+Added dynamic bullet boom generation (Vanilla and Calamity support)
+
+
 # V2.1.1
 **06/09/2020**
+
 Changed the BOOMerang to be more user friendly
 
 Changed the small bomb buy amount to 18 silver
