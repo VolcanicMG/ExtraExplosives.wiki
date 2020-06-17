@@ -31,12 +31,16 @@ Discord: [Join The Extra Explosives Discord!](https://discord.com/invite/gTQjQz4
 
 
 ## Creators
-Developer: [VolcanicMG](https://forums.terraria.org/index.php?members/volcanicmg.180007/)
+Developers
 
-Developer: [Codeloquence](https://forums.terraria.org/index.php?members/codeloquence.180007/)
+Head Director: Inkscape
+Vise Director: Codeloquence
+Programmers: Inkscape, Codeloquence, and Charlie
+Spriters: Kranot and Byron
+Sound Technician: ZETRYJEN
+Contributors
 
-Spriter: [Kranot](https://forums.terraria.org/index.php?members/kranot.117979/)
-
-Contributor: [Charlie](https://forums.terraria.org/index.php?members/charliemccorrmick.198674/)
+Wiki: naka and AlmightyOdin
+Others: Fire, DaveDeBoss, and Stevie
 
 _**Special thanks to those who helped us with coding issues here and there!**_
