@@ -34,13 +34,19 @@ Discord: [Join The Extra Explosives Discord!](https://discord.com/invite/gTQjQz4
 **_Developers_**
 
 **Head Director:** Inkscape
+
 **Vise Director:** Codeloquence
+
 **Programmers:** Inkscape, Codeloquence, and Charlie
+
 **Spriters:** Kranot and Byron
+
 **Sound Technician:** ZETRYJEN
+
 _**Contributors**_
 
 **Wiki:** naka and AlmightyOdin
+
 **Others:** Fire, DaveDeBoss, and Stevie
 
 _**Special thanks to those who helped us with coding issues here and there!**_
