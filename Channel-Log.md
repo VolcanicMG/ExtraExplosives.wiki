@@ -1,3 +1,45 @@
+# V2.3
+**06/19/2020**
+
+Updated the version checking so if there is no internet connection the player can still play without the game crashing on load
+
+Updated the bullet boom system so it is fully compatible with vanilla and modded bullets
+
+Added the land bridge
+
+
+# V2.2.2
+**06/17/2020**
+
+The mod now checks to see if the current version is updated
+
+Fixed a hot potato issue
+
+Added more info on the potato bomb
+
+Sponges now come from the merchant instead of the traveling merchant
+
+Added the tornado bomb and rainboom to the traveling merchant
+
+
+# V2.2.1
+**06/16/2020**
+
+Added the prism bomb
+
+Fixed the test dummy from being sucked up
+
+Added the hot potato
+
+Made the phase bomb more user friendly
+
+Updated the Rocket mini gun's sprite
+
+Fixed an issue with the bullet boom
+
+Added the potato
+
+
 # V2.2
 **06/13/2020**
 
