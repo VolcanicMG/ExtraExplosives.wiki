@@ -51,6 +51,9 @@
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/HellavatorItem.png)
 **Hellavator** - Tunnels down from your current position to the bottom of the world. _(Can destroy desert fossil)_
 
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/HotPotatoItem.png)
+**Hot Potato** - We don't get it either... Hold the left mouse button to charge.
+
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/HouseBombItem.png)
 **HouseBomb** - Out of the Way! NPC house coming through!
 
@@ -105,11 +108,17 @@
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Weapons/BoomerangItem.png)
 **BOOmerang** - It's Coming Back!!
 
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Weapons/PrismBomb.png)
+**Prism Bomb** - Explodes into a rainbow prism that damages enemies.
+
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Weapons/RocketMinigun.png)
 **Rocket Minigun** - Uses up a lot of rockets...
 
 
 # Items
+
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Items/PotatoItem.png)
+**Potato** - It's a potato...
 
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Items/SpongeItem.png)
 **Sponge** - Not very absorbent on its own...
