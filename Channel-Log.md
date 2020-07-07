@@ -1,3 +1,13 @@
+# V2.3.0.1
+**06/25/2020**
+
+Fixed some issues with the bullet boom's number drawing
+
+Fixed the recipe for the prism bomb
+
+Removed some pesky 3.0 items that somehow made it in
+
+
 # V2.3
 **06/19/2020**
 
