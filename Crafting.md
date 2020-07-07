@@ -30,9 +30,13 @@
 
 **Hellavator** _(Crafting: HeavyBomb(5), Deliquidifier(5), IronPickaxe(2), What is needed to craft: Anvil)_
 
+**Hot Potato** _(Crafting: Dynamite(1), Carrot(1), LivingFireBlock(10), What is needed to craft: Campfire)_
+
 **House Bomb** _(Crafting: Medium(1), Wood(25), Torch(2), What is needed to craft: Workbench)_
 
 **Hydromite** _(Crafting: Basic(1), WaterBucket(1), What is needed to craft: Anvil)_
+
+**Land Bridge** _(Crafting: Wood(700), StoneBlock(700), Torch(70), BuilderPotion(5), What is needed to craft: Anvil)_
 
 **Large Explosive** _(Crafting: Medium(1), Dynamite(3), Gel(10), StoneBlock(10), What is needed to craft: Anvil)_
 
@@ -45,6 +49,8 @@
 **Meteorite Buster** _(Crafting: Dynamite(3), Meteorite(1), What is needed to craft: Anvil)_
 
 **Phase Bomb** _(Crafting: Large(1), MeteoriteBar(2), What is needed to craft: Anvil)_
+
+**Potato** _(Crafting: Can Not Be Crafted)_
 
 **Rainboom** _(Crafting: Small(1), WaterBottle(5), Cloud(5), What is needed to craft: Workbench)_
 
@@ -76,6 +82,8 @@
 **Cherry Bomb** _(Can Not Be Crafted)_
 
 **First Strike Controller (Nuke)** _(Crafting: Gigantic(10), MartianConduitPlating(25), Wire(50), ShroomiteBar(25), What is needed to craft: Mythril Anvil)_
+
+**Prism Bomb** _(Crafting: LargeDiamond(1), LargeAmethyst(1), LargeEmerald(1), LargeRuby(1), FallenStar(10), What is needed to craft: Mythril Anvil)_
 
 **Rocket Minigun** _(Crafting: RocketLauncher(1), Chaingun(1), What is needed to craft: Mythril Anvil)_
 
