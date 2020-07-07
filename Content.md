@@ -60,6 +60,9 @@
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/HydromiteItem.png)
 **Hydromite** - Water everywhere!!!
 
+![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/LandBridgeItem.png)
+**Land Bridge** - Explodes into a long bridge across the world!
+
 ![](https://github.com/VolcanicMG/ExtraExplosives/blob/Wiki-Resources/Explosives/LargeExplosiveItem.png)
 **Large Explosive** - That did a lot of damage.
 
