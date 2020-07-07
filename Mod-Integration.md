@@ -12,9 +12,9 @@ Extra Explosives developers are working hard to make the Extra Explosives mod as
 
 ## Integrated Items
 
-**All Explosives** - Will react with the tiles in the currently supported mods. _(This means that "tougher" tiles can only be broken with "tougher" bombs)_
+**All Explosives** - Will react with all modded and vanilla tiles. _(This means that "tougher" tiles can only be broken with "tougher" bombs)_
 
-**Bullet Boom** - This item can be crafted to use bullets from all currently supported mods.
+**Bullet Boom** - This item can be crafted to use bullets from both vanilla and all mods.
 
 
 ### More Mod Integrations Coming Soon!
