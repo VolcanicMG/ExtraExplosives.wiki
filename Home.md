@@ -33,9 +33,9 @@ Discord: [Join The Extra Explosives Discord!](https://discord.com/invite/gTQjQz4
 ## Creators
 **_Developers_**
 
-**Head Director:** Inkscape
+**Head Director:** VolcanicMG
 
-**Vise Director:** Codeloquence
+**Vise Director:** Charlie
 
 **Programmers:** Inkscape, Codeloquence, and Charlie
 
